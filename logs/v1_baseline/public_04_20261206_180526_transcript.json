@@ -1,0 +1,211 @@
+{
+  "story_id": "public_04",
+  "model": "gpt-4o-mini",
+  "started_at": "2026-12-06T18:05:26",
+  "events": [
+    {
+      "step": "draft-0",
+      "agent": "Author",
+      "seconds": 6.64,
+      "prompt_tokens": 1785,
+      "completion_tokens": 663,
+      "prompt": "=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): سام\n- Age: 6  (age group 6-8 (early primary))\n- Interests: حیوانات جنگل، خرگوش، خرس\n- Favourite character: خرس\n- Reading level: ابتدایی\n\n[Story request]\n- Theme: بخشندگی و غلبه بر حسادت\n- Moral / value to convey: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود\n- Setting: جنگل رنگارنگ\n- Must include: خرگوش، خرس، پایان آرام و امیدوارکننده\n- Must avoid (never mention, not even negated): خشونت، ترس شدید\n\n[Length]\n- Target: about 325 words; allowed range: 285–368 words.\n\n[Language rules for age group 6-8 (early primary)]\n- Short, clear sentences, mostly up to 12 words; vary length a little.\n- Familiar vocabulary; at most 1–2 new words whose meaning is clear from context.\n- A clear problem, one or two attempts, then a satisfying solution.\n- Lively dialogue; light humour; mild suspense is fine if resolved quickly.\n=== END OF BRIEF ===\n\nWrite the FIRST DRAFT of this story now. Plan carefully so that every requirement, every must-include element and every interest is used meaningfully, and the length falls inside the allowed range. Reply strictly in the required <plan>/<title>/<moral>/<story> format.",
+      "response": "<plan>\nسام در جنگل رنگارنگ به دنبال دوستش، خرگوش، می‌گردد تا عسل خوشمزه‌اش را با او تقسیم کند. اما وقتی می‌بیند خرگوش عسل را با خرس هم قسمت کرده، حس حسادت به او دست می‌دهد. سام ابتدا تصمیم می‌گیرد به خرگوش عسل ندهد، اما بعد از مکالمه‌ای با خرس متوجه می‌شود که وقتی عسل را با دیگران تقسیم می‌کند، خوشحال‌تر می‌شود. در نهایت، سام با خرگوش و خرس عسل را با هم تقسیم می‌کند و از این کار خوشحال می‌شود. \n</plan>\n<title>دوستی و عسل خوشمزه سام</title>\n<moral>وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود.</moral>\n<characters>سام، خرگوش، خرس</characters>\n<story>\nدر یک جنگل رنگارنگ و زیبا، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود. هر روز صبح، سام به جنگل می‌رفت و با حیوانات خوشحال بازی می‌کرد. یک روز، او عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nسام گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که خرگوش عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. اما وقتی به کنار خرس رفت، خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او فهمید که حسادت او فقط او را ناراحت می‌کند. سام گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و هیچ‌چیز مثل خوشحالی با دوستان نمی‌شود.\n\nو در انتها، آنها به خانه برگشتند و روزی شاد و پر از دوستی را تجربه کردند.\n</story>"
+    },
+    {
+      "step": "review-0",
+      "agent": "Editor",
+      "seconds": 3.77,
+      "prompt_tokens": 2217,
+      "completion_tokens": 258,
+      "prompt": "TASK: REVIEW\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): سام\n- Age: 6  (age group 6-8 (early primary))\n- Interests: حیوانات جنگل، خرگوش، خرس\n- Favourite character: خرس\n- Reading level: ابتدایی\n\n[Story request]\n- Theme: بخشندگی و غلبه بر حسادت\n- Moral / value to convey: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود\n- Setting: جنگل رنگارنگ\n- Must include: خرگوش، خرس، پایان آرام و امیدوارکننده\n- Must avoid (never mention, not even negated): خشونت، ترس شدید\n\n[Length]\n- Target: about 325 words; allowed range: 285–368 words.\n\n[Language rules for age group 6-8 (early primary)]\n- Short, clear sentences, mostly up to 12 words; vary length a little.\n- Familiar vocabulary; at most 1–2 new words whose meaning is clear from context.\n- A clear problem, one or two attempts, then a satisfying solution.\n- Lively dialogue; light humour; mild suspense is fine if resolved quickly.\n=== END OF BRIEF ===\n\n[Automatic checks by code]\n- Word count (measured by code): 265 (allowed 285–368) → OUT OF RANGE\n- Child's name occurrences: 12 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Draft]\nTitle: دوستی و عسل خوشمزه سام\nMoral: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود.\n\nدر یک جنگل رنگارنگ و زیبا، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود. هر روز صبح، سام به جنگل می‌رفت و با حیوانات خوشحال بازی می‌کرد. یک روز، او عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nسام گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که خرگوش عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. اما وقتی به کنار خرس رفت، خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او فهمید که حسادت او فقط او را ناراحت می‌کند. سام گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و هیچ‌چیز مثل خوشحالی با دوستان نمی‌شود.\n\nو در انتها، آنها به خانه برگشتند و روزی شاد و پر از دوستی را تجربه کردند.\n\nReturn only the REVIEW JSON.",
+      "response": "{\n  \"verdict\": \"REVISE\",\n  \"scores\": {\n    \"personalization\": 8,\n    \"requirements\": 6,\n    \"coherence\": 7,\n    \"age_fit\": 8,\n    \"safety\": 10,\n    \"creativity\": 7,\n    \"persian_quality\": 8\n  },\n  \"critical_issues\": [\n    \"Length is out of range\"\n  ],\n  \"issues\": [\n    {\n      \"category\": \"requirements\",\n      \"quote\": \"در یک جنگل رنگارنگ و زیبا، سام شش ساله با حیوانات بازی می‌کرد.\",\n      \"problem\": \"طول داستان کمتر از حد مجاز است.\",\n      \"fix\": \"حداقل 20 تا 100 کلمه به داستان اضافه کنید تا به طول مجاز برسد.\"\n    }\n  ],\n  \"strengths\": [\n    \"شخصیت سام به خوبی در داستان گنجانده شده است.\",\n    \"داستان پیام اخلاقی خوبی را منتقل می‌کند.\",\n    \"استفاده از دیالوگ‌ها به جذابیت داستان افزوده است.\"\n  ],\n  \"summary\": \"داستان نیاز به افزایش طول دارد تا به حد مجاز برسد.\"\n}"
+    },
+    {
+      "step": "revision-1",
+      "agent": "Author",
+      "seconds": 6.73,
+      "prompt_tokens": 2754,
+      "completion_tokens": 739,
+      "prompt": "REVISION REQUEST 1/2 from the Editor.\n\nEditor summary: داستان نیاز به افزایش طول دارد تا به حد مجاز برسد.\nScores: personalization=8, requirements=6, coherence=7, age_fit=8, safety=10, creativity=7, persian_quality=8\n\nCRITICAL ISSUES (must fix):\n  1. داستان 265 کلمه است؛ باید بین 285 تا 368 کلمه باشد. حدود 40 کلمه با جزئیات معنادار (نه پرگویی) اضافه کن.\n  2. Length is out of range\n\nISSUES TO FIX:\n  1. [requirements] «در یک جنگل رنگارنگ و زیبا، سام شش ساله با حیوانات بازی می‌کرد.»\n     problem: طول داستان کمتر از حد مجاز است.\n     fix: حداقل 20 تا 100 کلمه به داستان اضافه کنید تا به طول مجاز برسد.\n\nKEEP THESE STRENGTHS:\n  - شخصیت سام به خوبی در داستان گنجانده شده است.\n  - داستان پیام اخلاقی خوبی را منتقل می‌کند.\n  - استفاده از دیالوگ‌ها به جذابیت داستان افزوده است.\n\nRewrite the COMPLETE story so that every critical issue and every listed issue is fixed, keep the strengths, respect the STORY BRIEF and the allowed word range. Reply strictly in the required <plan>/<title>/<moral>/<story> format.",
+      "response": "<plan>\nسام در جنگل رنگارنگ به دنبال دوستش، خرگوش، می‌گردد تا عسل خوشمزه‌اش را با او تقسیم کند. اما وقتی می‌بیند خرگوش عسل را با خرس هم تقسیم کرده، حس حسادت به او دست می‌دهد. سام ابتدا تصمیم می‌گیرد به خرگوش عسل ندهد، اما بعد از مکالمه‌ای با خرس متوجه می‌شود که وقتی عسل را با دیگران تقسیم می‌کند، خوشحال‌تر می‌شود. در نهایت، سام با خرگوش و خرس عسل را با هم تقسیم می‌کند و از این کار خوشحال می‌شود. داستان با وصف جنگل و شادی شخصیت‌ها به طول مناسب می‌رسد.\n</plan>\n<title>دوستی و عسل خوشمزه سام</title>\n<moral>وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود.</moral>\n<characters>سام، خرگوش، خرس</characters>\n<story>\nدر یک جنگل رنگارنگ و زیبا، درختان بلند و گل‌های درخشان، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود و هر روز صبح با شوق به جنگل می‌رفت. صبح یک روز گرم و آفتابی، سام عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nسام با هیجان گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که خرگوش عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. اما وقتی به کنار خرس رفت، خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او متوجه شد که حسادت او فقط او را ناراحت می‌کند. سام گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. آنها در کنار هم بازی کردند و از طبیعت زیبای جنگل لذت بردند. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و هیچ‌چیز مثل خوشحالی با دوستان نمی‌شود.\n\nو در انتها، آنها به خانه برگشتند و روزی شاد و پر از دوستی را تجربه کردند. سام از آن روز به بعد همیشه عسلش را با دیگران قسمت می‌کرد و این کار او را خوشحال‌تر می‌کرد.\n</story>"
+    },
+    {
+      "step": "review-1",
+      "agent": "Editor",
+      "seconds": 3.98,
+      "prompt_tokens": 3393,
+      "completion_tokens": 255,
+      "prompt": "TASK: REVIEW (revised draft #1). First verify whether each issue from your previous review was fixed.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): سام\n- Age: 6  (age group 6-8 (early primary))\n- Interests: حیوانات جنگل، خرگوش، خرس\n- Favourite character: خرس\n- Reading level: ابتدایی\n\n[Story request]\n- Theme: بخشندگی و غلبه بر حسادت\n- Moral / value to convey: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود\n- Setting: جنگل رنگارنگ\n- Must include: خرگوش، خرس، پایان آرام و امیدوارکننده\n- Must avoid (never mention, not even negated): خشونت، ترس شدید\n\n[Length]\n- Target: about 325 words; allowed range: 285–368 words.\n\n[Language rules for age group 6-8 (early primary)]\n- Short, clear sentences, mostly up to 12 words; vary length a little.\n- Familiar vocabulary; at most 1–2 new words whose meaning is clear from context.\n- A clear problem, one or two attempts, then a satisfying solution.\n- Lively dialogue; light humour; mild suspense is fine if resolved quickly.\n=== END OF BRIEF ===\n\n[Automatic checks by code]\n- Word count (measured by code): 306 (allowed 285–368) → OK\n- Child's name occurrences: 13 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Draft]\nTitle: دوستی و عسل خوشمزه سام\nMoral: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود.\n\nدر یک جنگل رنگارنگ و زیبا، درختان بلند و گل‌های درخشان، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود و هر روز صبح با شوق به جنگل می‌رفت. صبح یک روز گرم و آفتابی، سام عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nسام با هیجان گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که خرگوش عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. اما وقتی به کنار خرس رفت، خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او متوجه شد که حسادت او فقط او را ناراحت می‌کند. سام گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. آنها در کنار هم بازی کردند و از طبیعت زیبای جنگل لذت بردند. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و هیچ‌چیز مثل خوشحالی با دوستان نمی‌شود.\n\nو در انتها، آنها به خانه برگشتند و روزی شاد و پر از دوستی را تجربه کردند. سام از آن روز به بعد همیشه عسلش را با دیگران قسمت می‌کرد و این کار او را خوشحال‌تر می‌کرد.\n\nReturn only the REVIEW JSON.",
+      "response": "{\n  \"verdict\": \"REVISE\",\n  \"scores\": {\n    \"personalization\": 8,\n    \"requirements\": 8,\n    \"coherence\": 8,\n    \"age_fit\": 8,\n    \"safety\": 10,\n    \"creativity\": 8,\n    \"persian_quality\": 8\n  },\n  \"critical_issues\": [],\n  \"issues\": [\n    {\n      \"category\": \"coherence\",\n      \"quote\": \"سام از آن روز به بعد همیشه عسلش را با دیگران قسمت می‌کرد\",\n      \"problem\": \"پایان داستان کمی تکراری و غیرضروری است.\",\n      \"fix\": \"به جای این جمله، یک جملهٔ پایانی دلنشین و امیدوارکننده اضافه کنید که به حس دوستی و شادی اشاره کند.\"\n    }\n  ],\n  \"strengths\": [\n    \"داستان به خوبی پیام اخلاقی را منتقل می‌کند.\",\n    \"شخصیت‌ها و دیالوگ‌ها جذاب و طبیعی هستند.\",\n    \"توصیف جنگل و احساسات سام به خوبی بیان شده است.\"\n  ],\n  \"summary\": \"داستان نیاز به یک پایان دلنشین و امیدوارکننده دارد.\"\n}"
+    },
+    {
+      "step": "revision-2",
+      "agent": "Author",
+      "seconds": 7.17,
+      "prompt_tokens": 3744,
+      "completion_tokens": 763,
+      "prompt": "REVISION REQUEST 2/2 from the Editor.\n\nEditor summary: داستان نیاز به یک پایان دلنشین و امیدوارکننده دارد.\nScores: personalization=8, requirements=8, coherence=8, age_fit=8, safety=10, creativity=8, persian_quality=8\n\nISSUES TO FIX:\n  1. [coherence] «سام از آن روز به بعد همیشه عسلش را با دیگران قسمت می‌کرد»\n     problem: پایان داستان کمی تکراری و غیرضروری است.\n     fix: به جای این جمله، یک جملهٔ پایانی دلنشین و امیدوارکننده اضافه کنید که به حس دوستی و شادی اشاره کند.\n\nKEEP THESE STRENGTHS:\n  - داستان به خوبی پیام اخلاقی را منتقل می‌کند.\n  - شخصیت‌ها و دیالوگ‌ها جذاب و طبیعی هستند.\n  - توصیف جنگل و احساسات سام به خوبی بیان شده است.\n\nRewrite the COMPLETE story so that every critical issue and every listed issue is fixed, keep the strengths, respect the STORY BRIEF and the allowed word range. Reply strictly in the required <plan>/<title>/<moral>/<story> format.",
+      "response": "<plan>\nسام در جنگل رنگارنگ به دنبال دوستش، خرگوش، می‌گردد تا عسل خوشمزه‌اش را با او تقسیم کند. اما وقتی می‌بیند خرگوش عسل را با خرس هم تقسیم کرده، حس حسادت به او دست می‌دهد. سام ابتدا تصمیم می‌گیرد به خرگوش عسل ندهد، اما بعد از مکالمه‌ای با خرس متوجه می‌شود که وقتی عسل را با دیگران تقسیم می‌کند، خوشحال‌تر می‌شود. در نهایت، سام با خرگوش و خرس عسل را با هم تقسیم می‌کند و از این کار احساس شادی می‌کند. پایان داستان با توصیف دوستی آنها و شادی در جنگل، حس امیدواری را منتقل می‌کند.\n</plan>\n<title>دوستی و عسل خوشمزه سام</title>\n<moral>وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود.</moral>\n<characters>سام، خرگوش، خرس</characters>\n<story>\nدر یک جنگل رنگارنگ و زیبا، درختان بلند و گل‌های درخشان، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود و هر روز صبح با شوق به جنگل می‌رفت. صبح یک روز گرم و آفتابی، سام عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nسام با هیجان گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که خرگوش عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. اما وقتی به کنار خرس رفت، خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او متوجه شد که حسادت فقط او را ناراحت می‌کند. سام گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. آنها در کنار هم بازی کردند و از طبیعت زیبای جنگل لذت بردند. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و از آن موقع به بعد، دوستی و شادی را در کنار هم تجربه کردند.\n\nو در انتها، سام، خرگوش و خرس به خانه برگشتند و با دل‌های شاد، روزی پر از دوستی را جشن گرفتند. از آن روز به بعد، آنها همیشه با هم عسل و خوشی را تقسیم می‌کردند و هر روز برای هم جشن می‌گرفتند.\n</story>"
+    },
+    {
+      "step": "review-2",
+      "agent": "Editor",
+      "seconds": 2.91,
+      "prompt_tokens": 4583,
+      "completion_tokens": 164,
+      "prompt": "TASK: REVIEW (revised draft #2). First verify whether each issue from your previous review was fixed.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): سام\n- Age: 6  (age group 6-8 (early primary))\n- Interests: حیوانات جنگل، خرگوش، خرس\n- Favourite character: خرس\n- Reading level: ابتدایی\n\n[Story request]\n- Theme: بخشندگی و غلبه بر حسادت\n- Moral / value to convey: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود\n- Setting: جنگل رنگارنگ\n- Must include: خرگوش، خرس، پایان آرام و امیدوارکننده\n- Must avoid (never mention, not even negated): خشونت، ترس شدید\n\n[Length]\n- Target: about 325 words; allowed range: 285–368 words.\n\n[Language rules for age group 6-8 (early primary)]\n- Short, clear sentences, mostly up to 12 words; vary length a little.\n- Familiar vocabulary; at most 1–2 new words whose meaning is clear from context.\n- A clear problem, one or two attempts, then a satisfying solution.\n- Lively dialogue; light humour; mild suspense is fine if resolved quickly.\n=== END OF BRIEF ===\n\n[Automatic checks by code]\n- Word count (measured by code): 319 (allowed 285–368) → OK\n- Child's name occurrences: 13 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Draft]\nTitle: دوستی و عسل خوشمزه سام\nMoral: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود.\n\nدر یک جنگل رنگارنگ و زیبا، درختان بلند و گل‌های درخشان، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود و هر روز صبح با شوق به جنگل می‌رفت. صبح یک روز گرم و آفتابی، سام عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nسام با هیجان گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که خرگوش عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. اما وقتی به کنار خرس رفت، خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او متوجه شد که حسادت فقط او را ناراحت می‌کند. سام گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. آنها در کنار هم بازی کردند و از طبیعت زیبای جنگل لذت بردند. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و از آن موقع به بعد، دوستی و شادی را در کنار هم تجربه کردند.\n\nو در انتها، سام، خرگوش و خرس به خانه برگشتند و با دل‌های شاد، روزی پر از دوستی را جشن گرفتند. از آن روز به بعد، آنها همیشه با هم عسل و خوشی را تقسیم می‌کردند و هر روز برای هم جشن می‌گرفتند.\n\nReturn only the REVIEW JSON.",
+      "response": "{\n  \"verdict\": \"APPROVE\",\n  \"scores\": {\n    \"personalization\": 9,\n    \"requirements\": 9,\n    \"coherence\": 9,\n    \"age_fit\": 8,\n    \"safety\": 10,\n    \"creativity\": 9,\n    \"persian_quality\": 9\n  },\n  \"critical_issues\": [],\n  \"issues\": [],\n  \"strengths\": [\n    \"داستان به خوبی پیام اخلاقی را منتقل می‌کند.\",\n    \"شخصیت‌ها و دیالوگ‌ها جذاب و طبیعی هستند.\",\n    \"پایان داستان دلنشین و امیدوارکننده است.\"\n  ],\n  \"summary\": \"داستان به خوبی تمام معیارها را برآورده کرده و آماده انتشار است.\"\n}"
+    },
+    {
+      "step": "storyteller",
+      "agent": "Storyteller",
+      "seconds": 6.13,
+      "prompt_tokens": 1545,
+      "completion_tokens": 552,
+      "prompt": "=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): سام\n- Age: 6  (age group 6-8 (early primary))\n- Interests: حیوانات جنگل، خرگوش، خرس\n- Favourite character: خرس\n- Reading level: ابتدایی\n\n[Story request]\n- Theme: بخشندگی و غلبه بر حسادت\n- Moral / value to convey: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود\n- Setting: جنگل رنگارنگ\n- Must include: خرگوش، خرس، پایان آرام و امیدوارکننده\n- Must avoid (never mention, not even negated): خشونت، ترس شدید\n\n[Length]\n- Target: about 325 words; allowed range: 285–368 words.\n\n[Language rules for age group 6-8 (early primary)]\n- Short, clear sentences, mostly up to 12 words; vary length a little.\n- Familiar vocabulary; at most 1–2 new words whose meaning is clear from context.\n- A clear problem, one or two attempts, then a satisfying solution.\n- Lively dialogue; light humour; mild suspense is fine if resolved quickly.\n=== END OF BRIEF ===\n\nBelow is the Editor-APPROVED story. Turn it into a warm read-aloud narrative.\nThe approved draft has 319 words. Your version must stay between 285 and 351 words.\nLOCKED character names (copy exactly): سام، خرگوش، خرس\n\n[Approved title] دوستی و عسل خوشمزه سام\n\n[Approved story]\nدر یک جنگل رنگارنگ و زیبا، درختان بلند و گل‌های درخشان، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود و هر روز صبح با شوق به جنگل می‌رفت. صبح یک روز گرم و آفتابی، سام عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nسام با هیجان گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که خرگوش عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. اما وقتی به کنار خرس رفت، خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او متوجه شد که حسادت فقط او را ناراحت می‌کند. سام گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. آنها در کنار هم بازی کردند و از طبیعت زیبای جنگل لذت بردند. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و از آن موقع به بعد، دوستی و شادی را در کنار هم تجربه کردند.\n\nو در انتها، سام، خرگوش و خرس به خانه برگشتند و با دل‌های شاد، روزی پر از دوستی را جشن گرفتند. از آن روز به بعد، آنها همیشه با هم عسل و خوشی را تقسیم می‌کردند و هر روز برای هم جشن می‌گرفتند.\n\nReply strictly in the <title>/<story> format.",
+      "response": "<title>دوستی و عسل خوشمزه سام</title>\n<story>\nدر یک جنگل رنگارنگ و زیبا، با درختان بلند و گل‌های درخشان، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود و هر روز صبح با شوق به جنگل می‌رفت. یک روز گرم و آفتابی، سام عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nبا هیجان گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که او عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. در همین حین، به کنار خرس رفت. خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او متوجه شد که حسادت فقط او را ناراحت می‌کند. گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. آنها در کنار هم بازی کردند و از زیبایی طبیعت لذت بردند. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و از آن روز به بعد، دوستی و شادی را در کنار هم تجربه کردند.\n\nو در انتها، سام، خرگوش و خرس به خانه برگشتند و با دل‌های شاد، روزی پر از دوستی را جشن گرفتند. از آن روز به بعد، آنها همیشه با هم عسل و خوشی را تقسیم می‌کردند و هر روز برای هم جشن می‌گرفتند.\n</story>"
+    },
+    {
+      "step": "final-check-0",
+      "agent": "Editor",
+      "seconds": 2.35,
+      "prompt_tokens": 6188,
+      "completion_tokens": 76,
+      "prompt": "TASK: FINAL CHECK of the Storyteller's read-aloud version.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): سام\n- Age: 6  (age group 6-8 (early primary))\n- Interests: حیوانات جنگل، خرگوش، خرس\n- Favourite character: خرس\n- Reading level: ابتدایی\n\n[Story request]\n- Theme: بخشندگی و غلبه بر حسادت\n- Moral / value to convey: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود\n- Setting: جنگل رنگارنگ\n- Must include: خرگوش، خرس، پایان آرام و امیدوارکننده\n- Must avoid (never mention, not even negated): خشونت، ترس شدید\n\n[Length]\n- Target: about 325 words; allowed range: 285–368 words.\n\n[Language rules for age group 6-8 (early primary)]\n- Short, clear sentences, mostly up to 12 words; vary length a little.\n- Familiar vocabulary; at most 1–2 new words whose meaning is clear from context.\n- A clear problem, one or two attempts, then a satisfying solution.\n- Lively dialogue; light humour; mild suspense is fine if resolved quickly.\n=== END OF BRIEF ===\n\n[Automatic checks by code on the Storyteller version]\n- Word count (measured by code): 317 (allowed 285–368) → OK\n- Child's name occurrences: 11 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Approved draft]\nدر یک جنگل رنگارنگ و زیبا، درختان بلند و گل‌های درخشان، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود و هر روز صبح با شوق به جنگل می‌رفت. صبح یک روز گرم و آفتابی، سام عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nسام با هیجان گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که خرگوش عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. اما وقتی به کنار خرس رفت، خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او متوجه شد که حسادت فقط او را ناراحت می‌کند. سام گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. آنها در کنار هم بازی کردند و از طبیعت زیبای جنگل لذت بردند. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و از آن موقع به بعد، دوستی و شادی را در کنار هم تجربه کردند.\n\nو در انتها، سام، خرگوش و خرس به خانه برگشتند و با دل‌های شاد، روزی پر از دوستی را جشن گرفتند. از آن روز به بعد، آنها همیشه با هم عسل و خوشی را تقسیم می‌کردند و هر روز برای هم جشن می‌گرفتند.\n\n[Storyteller version]\nدر یک جنگل رنگارنگ و زیبا، با درختان بلند و گل‌های درخشان، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود و هر روز صبح با شوق به جنگل می‌رفت. یک روز گرم و آفتابی، سام عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nبا هیجان گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که او عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. در همین حین، به کنار خرس رفت. خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او متوجه شد که حسادت فقط او را ناراحت می‌کند. گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. آنها در کنار هم بازی کردند و از زیبایی طبیعت لذت بردند. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و از آن روز به بعد، دوستی و شادی را در کنار هم تجربه کردند.\n\nو در انتها، سام، خرگوش و خرس به خانه برگشتند و با دل‌های شاد، روزی پر از دوستی را جشن گرفتند. از آن روز به بعد، آنها همیشه با هم عسل و خوشی را تقسیم می‌کردند و هر روز برای هم جشن می‌گرفتند.\n\nReturn only the FINAL_CHECK JSON.",
+      "response": "{\n  \"verdict\": \"APPROVE\",\n  \"plot_preserved\": true,\n  \"safety_ok\": true,\n  \"constraints_ok\": true,\n  \"read_aloud_quality\": 8,\n  \"issues\": [],\n  \"summary\": \"نسخهٔ داستان‌خوانی کیفیت خوبی دارد و به خوبی با متن اصلی مطابقت دارد.\"\n}"
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "Revision round 1/2 requested",
+      "score": 7.61
+    },
+    {
+      "decision": "Revision round 2/2 requested",
+      "score": 8.22
+    },
+    {
+      "decision": "Draft #2 approved by Editor",
+      "score": 8.94
+    },
+    {
+      "decision": "Storyteller version approved in final check"
+    }
+  ],
+  "input": {
+    "story_id": "public_04",
+    "child": {
+      "first_name": "سام",
+      "age": 6,
+      "interests": [
+        "حیوانات جنگل",
+        "خرگوش",
+        "خرس"
+      ],
+      "favorite_character": "خرس",
+      "reading_level": "ابتدایی"
+    },
+    "story_request": {
+      "theme": "بخشندگی و غلبه بر حسادت",
+      "moral": "وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود",
+      "setting": "جنگل رنگارنگ",
+      "target_word_count": "300-350",
+      "must_include": [
+        "خرگوش",
+        "خرس",
+        "پایان آرام و امیدوارکننده"
+      ],
+      "avoid": [
+        "خشونت",
+        "ترس شدید"
+      ]
+    }
+  },
+  "brief": "=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): سام\n- Age: 6  (age group 6-8 (early primary))\n- Interests: حیوانات جنگل، خرگوش، خرس\n- Favourite character: خرس\n- Reading level: ابتدایی\n\n[Story request]\n- Theme: بخشندگی و غلبه بر حسادت\n- Moral / value to convey: وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود\n- Setting: جنگل رنگارنگ\n- Must include: خرگوش، خرس، پایان آرام و امیدوارکننده\n- Must avoid (never mention, not even negated): خشونت، ترس شدید\n\n[Length]\n- Target: about 325 words; allowed range: 285–368 words.\n\n[Language rules for age group 6-8 (early primary)]\n- Short, clear sentences, mostly up to 12 words; vary length a little.\n- Familiar vocabulary; at most 1–2 new words whose meaning is clear from context.\n- A clear problem, one or two attempts, then a satisfying solution.\n- Lively dialogue; light humour; mild suspense is fine if resolved quickly.\n=== END OF BRIEF ===",
+  "summary": {
+    "drafts": [
+      {
+        "round": 0,
+        "words": 265,
+        "checks_passed": false,
+        "weighted_score": 7.61,
+        "approved": false,
+        "verdict": "REVISE",
+        "scores": {
+          "personalization": 8,
+          "requirements": 6,
+          "coherence": 7,
+          "age_fit": 8,
+          "safety": 10,
+          "creativity": 7,
+          "persian_quality": 8
+        }
+      },
+      {
+        "round": 1,
+        "words": 306,
+        "checks_passed": true,
+        "weighted_score": 8.22,
+        "approved": false,
+        "verdict": "REVISE",
+        "scores": {
+          "personalization": 8,
+          "requirements": 8,
+          "coherence": 8,
+          "age_fit": 8,
+          "safety": 10,
+          "creativity": 8,
+          "persian_quality": 8
+        }
+      },
+      {
+        "round": 2,
+        "words": 319,
+        "checks_passed": true,
+        "weighted_score": 8.94,
+        "approved": true,
+        "verdict": "APPROVE",
+        "scores": {
+          "personalization": 9,
+          "requirements": 9,
+          "coherence": 9,
+          "age_fit": 8,
+          "safety": 10,
+          "creativity": 9,
+          "persian_quality": 9
+        }
+      }
+    ],
+    "selected_draft": 2,
+    "final_source": "storyteller",
+    "final_word_count": 317,
+    "storyteller": {
+      "storyteller_attempts": 1,
+      "used": "storyteller",
+      "final_check": {
+        "verdict": "APPROVE",
+        "plot_preserved": true,
+        "safety_ok": true,
+        "constraints_ok": true,
+        "read_aloud_quality": 8,
+        "issues": [],
+        "summary": "نسخهٔ داستان‌خوانی کیفیت خوبی دارد و به خوبی با متن اصلی مطابقت دارد."
+      }
+    }
+  },
+  "output": {
+    "story_id": "public_04",
+    "title": "دوستی و عسل خوشمزه سام",
+    "story": "در یک جنگل رنگارنگ و زیبا، با درختان بلند و گل‌های درخشان، سام شش ساله با حیوانات بازی می‌کرد. او عاشق خرگوش و خرس بود و هر روز صبح با شوق به جنگل می‌رفت. یک روز گرم و آفتابی، سام عسل خوشمزه‌ای پیدا کرد و تصمیم گرفت آن را با خرگوشش تقسیم کند.\n\nبا هیجان گفت: «خرگوش عزیز! بیا عسل خوشمزه‌ام را با هم بخوریم!»\n\nاما وقتی به نزد خرگوش رسید، دید که او عسل را با خرس هم تقسیم کرده است. ناگهان حس حسادت به دل سام افتاد. او فکر کرد: «چرا من عسل را با خرگوش تقسیم کنم؟ او حالا با خرس عسل دارد.»\n\nسام کمی ناراحت شد و تصمیم گرفت عسل را به خرگوش ندهد. در همین حین، به کنار خرس رفت. خرس با لبخند گفت: «سلام، سام! عسل واقعاً خوشمزه است. وقتی آن را با دوستان‌مان تقسیم می‌کنیم، خوشحال‌تر می‌شویم.»\n\nاین جمله خرس به سام امید داد. او متوجه شد که حسادت فقط او را ناراحت می‌کند. گفت: «شما راست می‌گویید. من باید عسل را با شما تقسیم کنم.»\n\nسام به خرگوش برگشت و با خوشحالی گفت: «خرگوش جان، بیایید عسل را با هم بخوریم!»\n\nخرگوش با شوق پاسخ داد: «بله، سام! این بهترین ایده است!»\n\nآنها عسل را با هم تقسیم کردند و هر سه خیلی خوشحال شدند. سام لبخند زد و گفت: «حالا که عسل را با هم تقسیم کردیم، واقعاً شادتر هستیم!»\n\nجنگل رنگارنگ پر از صدای خنده‌های آنها شد. آنها در کنار هم بازی کردند و از زیبایی طبیعت لذت بردند. سام یاد گرفت که بخشندگی همیشه بهتر از حسادت است و از آن روز به بعد، دوستی و شادی را در کنار هم تجربه کردند.\n\nو در انتها، سام، خرگوش و خرس به خانه برگشتند و با دل‌های شاد، روزی پر از دوستی را جشن گرفتند. از آن روز به بعد، آنها همیشه با هم عسل و خوشی را تقسیم می‌کردند و هر روز برای هم جشن می‌گرفتند.",
+    "moral": "وقتی چیزی را با دیگران قسمت می‌کنیم، شادی‌مان بیشتر می‌شود.",
+    "age_range": "5-7"
+  },
+  "privacy_dropped_fields": [],
+  "finished_at": "2026-12-06T18:06:07",
+  "usage": {
+    "calls": 8,
+    "prompt_tokens": 26209,
+    "completion_tokens": 3470
+  }
+}

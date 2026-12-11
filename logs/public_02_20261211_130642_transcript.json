@@ -1,0 +1,357 @@
+{
+  "story_id": "public_02",
+  "model": "gpt-4o-mini",
+  "started_at": "2026-12-11T13:06:42",
+  "events": [
+    {
+      "step": "draft-0",
+      "agent": "Author",
+      "seconds": 5.89,
+      "prompt_tokens": 2326,
+      "completion_tokens": 569,
+      "prompt": "=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): نیکا\n- Age: 5  (age group 3-5 (preschool))\n- Interests: لاک‌پشت دریایی، ماهی‌های رنگارنگ، اقیانوس\n- Favourite character: لاک‌پشت دریایی\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: مراقبت از محیط زیست\n- Moral / value to convey: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم\n- Setting: یک شهر زیر آب\n- Must include: یک لاک‌پشت، یک راه‌حل ساده برای تمیز کردن دریا\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (language_style): زبان بسیار ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\nWrite the FIRST DRAFT of this story now. Plan carefully so that every requirement, every must-include element and every interest is used meaningfully.\nLENGTH PLAN: about 249 words (allowed 190–262). Write about 6 paragraphs of roughly 40–50 words each, written as full scenes, not summaries. First drafts are usually far too short; a draft under the minimum is rejected automatically.\nReply strictly in the required <plan>/<title>/<moral>/<characters>/<story> format.",
+      "response": "<plan>\nGOAL: نیکا می‌خواهد از دریا مراقبت کند\nPROBLEM: دریا کثیف و پر از زباله است\nINTERESTS: نیکا می‌تواند با لاک‌پشت دریایی و ماهی‌های رنگارنگ درباره دریا صحبت کند و راه‌حل پیدا کند\nCHILD_ACTION: نیکا با کمک لاک‌پشت دریایی زباله‌ها را جمع‌آوری می‌کند\nMORAL_EVENT: نیکا می‌فهمد که با کارهای کوچک می‌تواند دریا را پاک کند\nADULT: مامان\nSAFETY_ADJUSTMENT: none\n</plan>\n<title>نیکا و لاک‌پشت دریایی</title>\n<moral>با کارهای کوچک می‌توانیم از دریا مراقبت کنیم.</moral>\n<characters>نیکا، لاک‌پشت دریایی، مامان</characters>\n<story>\nنیکا یک دختر کوچولوی شاد بود. او عاشق دریا بود. او هر روز به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند.\n\nیک روز، نیکا به دریا رفت. ولی او دید که دریا کثیف است. زباله‌ها در آب شناور بودند. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز باشد.\n\nنیکا با فکر کردن به لاک‌پشت دریایی، یک ایده به ذهنش رسید. او می‌توانست زباله‌ها را جمع کند. نیکا به مامانش گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان گفت: «عالی است، نیکا!»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد. ماهی‌های رنگارنگ خوشحال بودند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است. \n\nحالا نیکا هر روز از دریا مراقبت می‌کند. او به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» \n</story>"
+    },
+    {
+      "step": "review-0",
+      "agent": "Editor",
+      "seconds": 4.72,
+      "prompt_tokens": 3101,
+      "completion_tokens": 422,
+      "prompt": "TASK: REVIEW\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): نیکا\n- Age: 5  (age group 3-5 (preschool))\n- Interests: لاک‌پشت دریایی، ماهی‌های رنگارنگ، اقیانوس\n- Favourite character: لاک‌پشت دریایی\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: مراقبت از محیط زیست\n- Moral / value to convey: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم\n- Setting: یک شهر زیر آب\n- Must include: یک لاک‌پشت، یک راه‌حل ساده برای تمیز کردن دریا\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (language_style): زبان بسیار ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\n[Automatic checks by code]\n- Word count (measured by code): 180 (allowed 190–262) → OUT OF RANGE\n- Child's name occurrences: 13 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Draft]\nTitle: نیکا و لاک‌پشت دریایی\nMoral: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم.\n\nنیکا یک دختر کوچولوی شاد بود. او عاشق دریا بود. او هر روز به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند.\n\nیک روز، نیکا به دریا رفت. ولی او دید که دریا کثیف است. زباله‌ها در آب شناور بودند. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز باشد.\n\nنیکا با فکر کردن به لاک‌پشت دریایی، یک ایده به ذهنش رسید. او می‌توانست زباله‌ها را جمع کند. نیکا به مامانش گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان گفت: «عالی است، نیکا!»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد. ماهی‌های رنگارنگ خوشحال بودند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند. او به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!»\n\nReturn only the REVIEW JSON.",
+      "response": "{\n  \"verdict\": \"REVISE\",\n  \"checklist\": {\n    \"child_drives_solution\": {\"pass\": true, \"evidence\": \"نیکا با فکر کردن به لاک‌پشت دریایی، یک ایده به ذهنش رسید.\"},\n    \"interests_drive_plot\": {\"pass\": true, \"evidence\": \"نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد.\"},\n    \"must_include_meaningful\": {\"pass\": true, \"evidence\": \"نیکا با کمک لاک‌پشت دریایی زباله‌ها را جمع کردند.\"},\n    \"moral_shown_not_preached\": {\"pass\": true, \"evidence\": \"نیکا فهمید که با کارهای کوچک می‌تواند کمک کند.\"},\n    \"safe_and_supervised\": {\"pass\": true, \"evidence\": \"مامان گفت: «عالی است، نیکا!»\"},\n    \"logical_and_consistent\": {\"pass\": true, \"evidence\": \"\"},\n    \"natural_persian\": {\"pass\": true, \"evidence\": \"\"}\n  },\n  \"scores\": {\"personalization\": 8, \"requirements\": 6, \"coherence\": 8, \"age_fit\": 7, \"safety\": 10, \"creativity\": 7, \"persian_quality\": 9},\n  \"critical_issues\": [\"کوتاه بودن متن\"],\n  \"issues\": [\n    {\n      \"category\": \"requirements\",\n      \"quote\": \"\",\n      \"problem\": \"تعداد کلمات کمتر از حد مجاز است.\",\n      \"fix\": \"متن را به 190 کلمه یا بیشتر برسانید.\"\n    }\n  ],\n  \"strengths\": [\"شخصیت نیکا به خوبی توصیف شده است.\", \"داستان پیام مثبتی دارد.\", \"زبان ساده و قابل فهم است.\"],\n  \"previous_issues\": [],\n  \"summary\": \"داستان نیاز به افزایش تعداد کلمات دارد.\"\n}"
+    },
+    {
+      "step": "revision-1",
+      "agent": "Author",
+      "seconds": 6.05,
+      "prompt_tokens": 3170,
+      "completion_tokens": 634,
+      "prompt": "REVISION REQUEST 1/2 from the Editor.\n\nEditor summary: داستان نیاز به افزایش تعداد کلمات دارد.\nScores: personalization=8, requirements=6, coherence=8, age_fit=7, safety=10, creativity=7, persian_quality=9\n\nCRITICAL ISSUES (must fix):\n  1. داستان 180 کلمه است؛ باید بین 190 تا 262 کلمه باشد. حدود 30 کلمه با جزئیات معنادار (نه پرگویی) اضافه کن.\n  2. کوتاه بودن متن\n\nISSUES TO FIX:\n  1. [requirements]\n     problem: تعداد کلمات کمتر از حد مجاز است.\n     fix: متن را به 190 کلمه یا بیشتر برسانید.\n\nKEEP THESE STRENGTHS:\n  - شخصیت نیکا به خوبی توصیف شده است.\n  - داستان پیام مثبتی دارد.\n  - زبان ساده و قابل فهم است.\n\nYour previous draft had 180 words; the revised story must have 190–262 words.\nRewrite the COMPLETE story so that every critical issue and every listed issue is fixed, keep the strengths, respect the STORY BRIEF and the allowed word range. Reply strictly in the required <plan>/<title>/<moral>/<characters>/<story> format.",
+      "response": "<plan>\nGOAL: نیکا می‌خواهد از دریا مراقبت کند\nPROBLEM: دریا کثیف و پر از زباله است\nINTERESTS: نیکا می‌تواند با لاک‌پشت دریایی و ماهی‌های رنگارنگ درباره دریا صحبت کند و راه‌حل پیدا کند\nCHILD_ACTION: نیکا با کمک لاک‌پشت دریایی زباله‌ها را جمع‌آوری می‌کند\nMORAL_EVENT: نیکا می‌فهمد که با کارهای کوچک می‌تواند دریا را پاک کند\nADULT: مامان\nSAFETY_ADJUSTMENT: none\n</plan>\n<title>نیکا و لاک‌پشت دریایی</title>\n<moral>با کارهای کوچک می‌توانیم از دریا مراقبت کنیم.</moral>\n<characters>نیکا، لاک‌پشت دریایی، مامان</characters>\n<story>\nنیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی excited بود اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلتنگی او را گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر همان حال، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او می‌توانست زباله‌ها را جمع کند. نیکا به مامانش گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است. \n\nحالا نیکا هر روز از دریا مراقبت می‌کند و حتی به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند. \n</story>"
+    },
+    {
+      "step": "review-1",
+      "agent": "Editor",
+      "seconds": 6.0,
+      "prompt_tokens": 4488,
+      "completion_tokens": 580,
+      "prompt": "TASK: REVIEW (revised draft #1). For each previous issue below, mark it RESOLVED or NOT_RESOLVED in `previous_issues` with a quote from the CURRENT draft; do not repeat resolved issues.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): نیکا\n- Age: 5  (age group 3-5 (preschool))\n- Interests: لاک‌پشت دریایی، ماهی‌های رنگارنگ، اقیانوس\n- Favourite character: لاک‌پشت دریایی\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: مراقبت از محیط زیست\n- Moral / value to convey: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم\n- Setting: یک شهر زیر آب\n- Must include: یک لاک‌پشت، یک راه‌حل ساده برای تمیز کردن دریا\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (language_style): زبان بسیار ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\n[Your previous issues]\n1. داستان 180 کلمه است؛ باید بین 190 تا 262 کلمه باشد. حدود 30 کلمه با جزئیات معنادار (نه پرگویی) اضافه کن.\n2. کوتاه بودن متن\n3. [requirements] تعداد کلمات کمتر از حد مجاز است.\n\n[Automatic checks by code]\n- Word count (measured by code): 229 (allowed 190–262) → OK\n- Child's name occurrences: 13 → OK\n- Avoid-list terms literally found: none\n- Latin-script words found: excited → MUST REPLACE WITH PERSIAN\n\n[Draft]\nTitle: نیکا و لاک‌پشت دریایی\nMoral: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم.\n\nنیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی excited بود اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلتنگی او را گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر همان حال، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او می‌توانست زباله‌ها را جمع کند. نیکا به مامانش گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و حتی به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند.\n\nReturn only the REVIEW JSON.",
+      "response": "{\n  \"verdict\": \"REVISE\",\n  \"checklist\": {\n    \"child_drives_solution\": {\"pass\": true, \"evidence\": \"نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید.\"},\n    \"interests_drive_plot\": {\"pass\": true, \"evidence\": \"نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد.\"},\n    \"must_include_meaningful\": {\"pass\": true, \"evidence\": \"نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند.\"},\n    \"moral_shown_not_preached\": {\"pass\": true, \"evidence\": \"او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند.\"},\n    \"safe_and_supervised\": {\"pass\": true, \"evidence\": \"مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\"},\n    \"logical_and_consistent\": {\"pass\": true, \"evidence\": \"\"},\n    \"natural_persian\": {\"pass\": false, \"evidence\": \"او خیلی excited بود\"}\n  },\n  \"scores\": {\"personalization\": 8, \"requirements\": 8, \"coherence\": 8, \"age_fit\": 7, \"safety\": 10, \"creativity\": 7, \"persian_quality\": 8},\n  \"critical_issues\": [\"استفاده از کلمهٔ لاتین\"],\n  \"issues\": [\n    {\n      \"category\": \"persian_quality\",\n      \"quote\": \"او خیلی excited بود\",\n      \"problem\": \"استفاده از کلمهٔ لاتین در متن.\",\n      \"fix\": \"کلمهٔ «excited» را با معادل فارسی آن جایگزین کنید.\"\n    }\n  ],\n  \"strengths\": [\"شخصیت نیکا به خوبی توصیف شده است.\", \"داستان پیام مثبتی دارد.\", \"زبان ساده و قابل فهم است.\"],\n  \"previous_issues\": [\n    {\"issue\": \"تعداد کلمات کمتر از حد مجاز است.\", \"status\": \"RESOLVED\", \"evidence\": \"داستان 229 کلمه است.\"},\n    {\"issue\": \"کوتاه بودن متن\", \"status\": \"RESOLVED\", \"evidence\": \"داستان 229 کلمه است.\"},\n    {\"issue\": \"[requirements] تعداد کلمات کمتر از حد مجاز است.\", \"status\": \"RESOLVED\", \"evidence\": \"داستان 229 کلمه است.\"}\n  ],\n  \"summary\": \"داستان به جز یک کلمهٔ لاتین، به خوبی اصلاح شده است.\"\n}"
+    },
+    {
+      "step": "revision-2",
+      "agent": "Author",
+      "seconds": 6.69,
+      "prompt_tokens": 4110,
+      "completion_tokens": 634,
+      "prompt": "REVISION REQUEST 2/2 from the Editor.\n\nEditor summary: داستان به جز یک کلمهٔ لاتین، به خوبی اصلاح شده است.\nScores: personalization=8, requirements=8, coherence=8, age_fit=7, safety=10, creativity=7, persian_quality=8\n\nCRITICAL ISSUES (must fix):\n  1. کلمات با حروف لاتین در متن آمده‌اند و باید با معادل فارسی جایگزین شوند: excited\n  2. خطاهای دستوری و واژه‌های نامناسب یا ترجمه‌گونه اصلاح شوند.\n  3. استفاده از کلمهٔ لاتین\n\nISSUES TO FIX:\n  1. [persian_quality] «او خیلی excited بود»\n     problem: استفاده از کلمهٔ لاتین در متن.\n     fix: کلمهٔ «excited» را با معادل فارسی آن جایگزین کنید.\n\nKEEP THESE STRENGTHS:\n  - شخصیت نیکا به خوبی توصیف شده است.\n  - داستان پیام مثبتی دارد.\n  - زبان ساده و قابل فهم است.\n\nYour previous draft had 229 words; the revised story must have 190–262 words.\nRewrite the COMPLETE story so that every critical issue and every listed issue is fixed, keep the strengths, respect the STORY BRIEF and the allowed word range. Reply strictly in the required <plan>/<title>/<moral>/<characters>/<story> format.",
+      "response": "<plan>\nGOAL: نیکا می‌خواهد از دریا مراقبت کند\nPROBLEM: دریا کثیف و پر از زباله است\nINTERESTS: نیکا می‌تواند با لاک‌پشت دریایی و ماهی‌های رنگارنگ درباره دریا صحبت کند و راه‌حل پیدا کند\nCHILD_ACTION: نیکا با کمک لاک‌پشت دریایی زباله‌ها را جمع‌آوری می‌کند\nMORAL_EVENT: نیکا می‌فهمد که با کارهای کوچک می‌تواند دریا را پاک کند\nADULT: مامان\nSAFETY_ADJUSTMENT: none\n</plan>\n<title>نیکا و لاک‌پشت دریایی</title>\n<moral>با کارهای کوچک می‌توانیم از دریا مراقبت کنیم.</moral>\n<characters>نیکا، لاک‌پشت دریایی، مامان</characters>\n<story>\nنیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلتنگی او را گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر همان حال، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او می‌توانست زباله‌ها را جمع کند. نیکا به مامانش گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و حتی به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند. \n</story>"
+    },
+    {
+      "step": "review-2",
+      "agent": "Editor",
+      "seconds": 5.43,
+      "prompt_tokens": 6015,
+      "completion_tokens": 505,
+      "prompt": "TASK: REVIEW (revised draft #2). For each previous issue below, mark it RESOLVED or NOT_RESOLVED in `previous_issues` with a quote from the CURRENT draft; do not repeat resolved issues.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): نیکا\n- Age: 5  (age group 3-5 (preschool))\n- Interests: لاک‌پشت دریایی، ماهی‌های رنگارنگ، اقیانوس\n- Favourite character: لاک‌پشت دریایی\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: مراقبت از محیط زیست\n- Moral / value to convey: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم\n- Setting: یک شهر زیر آب\n- Must include: یک لاک‌پشت، یک راه‌حل ساده برای تمیز کردن دریا\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (language_style): زبان بسیار ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\n[Your previous issues]\n1. کلمات با حروف لاتین در متن آمده‌اند و باید با معادل فارسی جایگزین شوند: excited\n2. استفاده از کلمهٔ لاتین\n3. [persian_quality] استفاده از کلمهٔ لاتین در متن.\n\n[Automatic checks by code]\n- Word count (measured by code): 229 (allowed 190–262) → OK\n- Child's name occurrences: 13 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Draft]\nTitle: نیکا و لاک‌پشت دریایی\nMoral: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم.\n\nنیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلتنگی او را گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر همان حال، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او می‌توانست زباله‌ها را جمع کند. نیکا به مامانش گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و حتی به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند.\n\nReturn only the REVIEW JSON.",
+      "response": "{\n  \"verdict\": \"APPROVE\",\n  \"checklist\": {\n    \"child_drives_solution\": {\"pass\": true, \"evidence\": \"نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید.\"},\n    \"interests_drive_plot\": {\"pass\": true, \"evidence\": \"نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد.\"},\n    \"must_include_meaningful\": {\"pass\": true, \"evidence\": \"نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند.\"},\n    \"moral_shown_not_preached\": {\"pass\": true, \"evidence\": \"او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند.\"},\n    \"safe_and_supervised\": {\"pass\": true, \"evidence\": \"مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\"},\n    \"logical_and_consistent\": {\"pass\": true, \"evidence\": \"\"},\n    \"natural_persian\": {\"pass\": true, \"evidence\": \"\"}\n  },\n  \"scores\": {\"personalization\": 8, \"requirements\": 10, \"coherence\": 8, \"age_fit\": 7, \"safety\": 10, \"creativity\": 7, \"persian_quality\": 9},\n  \"critical_issues\": [],\n  \"issues\": [],\n  \"strengths\": [\"شخصیت نیکا به خوبی توصیف شده است.\", \"داستان پیام مثبتی دارد.\", \"زبان ساده و قابل فهم است.\"],\n  \"previous_issues\": [\n    {\"issue\": \"کلمات با حروف لاتین در متن آمده‌اند و باید با معادل فارسی جایگزین شوند: excited\", \"status\": \"RESOLVED\", \"evidence\": \"او خیلی خوشحال بود\"},\n    {\"issue\": \"استفاده از کلمهٔ لاتین\", \"status\": \"RESOLVED\", \"evidence\": \"او خیلی خوشحال بود\"},\n    {\"issue\": \"[persian_quality] استفاده از کلمهٔ لاتین در متن.\", \"status\": \"RESOLVED\", \"evidence\": \"او خیلی خوشحال بود\"}\n  ],\n  \"summary\": \"داستان به خوبی اصلاح شده و آمادهٔ انتشار است.\"\n}"
+    },
+    {
+      "step": "storyteller",
+      "agent": "Storyteller",
+      "seconds": 5.47,
+      "prompt_tokens": 1582,
+      "completion_tokens": 448,
+      "prompt": "=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): نیکا\n- Age: 5  (age group 3-5 (preschool))\n- Interests: لاک‌پشت دریایی، ماهی‌های رنگارنگ، اقیانوس\n- Favourite character: لاک‌پشت دریایی\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: مراقبت از محیط زیست\n- Moral / value to convey: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم\n- Setting: یک شهر زیر آب\n- Must include: یک لاک‌پشت، یک راه‌حل ساده برای تمیز کردن دریا\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (language_style): زبان بسیار ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\nBelow is the Editor-APPROVED story. Turn it into a warm read-aloud narrative.\nThe approved draft has 229 words. Your version must stay between 190 and 252 words.\nLOCKED character names (copy exactly): نیکا، لاک‌پشت دریایی، مامان\n\n[Approved title] نیکا و لاک‌پشت دریایی\n\n[Approved story]\nنیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلتنگی او را گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر همان حال، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او می‌توانست زباله‌ها را جمع کند. نیکا به مامانش گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و حتی به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند.\n\nReply strictly in the <title>/<story> format.",
+      "response": "<title>نیکا و لاک‌پشت دریایی</title>\n<story>\nیکی بود، یکی نبود. یک دختر کوچولوی شاد و باهوش به نام نیکا بود. نیکا عاشق دریا بود. او همیشه در خیال خود به اقیانوس می‌رفت. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود. اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلش گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر آن لحظه، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او با صدای شاد گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» و این‌گونه، نیکا خوابش را با خیال راحت و خوشی می‌بیند. \n</story>"
+    },
+    {
+      "step": "final-check-0",
+      "agent": "Editor",
+      "seconds": 3.45,
+      "prompt_tokens": 7786,
+      "completion_tokens": 199,
+      "prompt": "TASK: FINAL CHECK of the Storyteller's read-aloud version.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): نیکا\n- Age: 5  (age group 3-5 (preschool))\n- Interests: لاک‌پشت دریایی، ماهی‌های رنگارنگ، اقیانوس\n- Favourite character: لاک‌پشت دریایی\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: مراقبت از محیط زیست\n- Moral / value to convey: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم\n- Setting: یک شهر زیر آب\n- Must include: یک لاک‌پشت، یک راه‌حل ساده برای تمیز کردن دریا\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (language_style): زبان بسیار ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\n[Automatic checks by code on the Storyteller version]\n- Word count (measured by code): 225 (allowed 190–262) → OK\n- Child's name occurrences: 14 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Approved draft]\nنیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلتنگی او را گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر همان حال، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او می‌توانست زباله‌ها را جمع کند. نیکا به مامانش گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و حتی به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند.\n\n[Storyteller version]\nیکی بود، یکی نبود. یک دختر کوچولوی شاد و باهوش به نام نیکا بود. نیکا عاشق دریا بود. او همیشه در خیال خود به اقیانوس می‌رفت. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود. اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلش گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر آن لحظه، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او با صدای شاد گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» و این‌گونه، نیکا خوابش را با خیال راحت و خوشی می‌بیند.\n\nReturn only the FINAL_CHECK JSON.",
+      "response": "{\n  \"verdict\": \"REVISE\",\n  \"plot_preserved\": false,\n  \"safety_ok\": true,\n  \"constraints_ok\": true,\n  \"read_aloud_quality\": 7,\n  \"issues\": [\n    {\n      \"quote\": \"یکی بود، یکی نبود.\",\n      \"problem\": \"تغییر در ساختار داستان.\",\n      \"fix\": \"از شروع داستان با «یکی بود، یکی نبود» خودداری کنید و از متن اصلی شروع کنید.\"\n    },\n    {\n      \"quote\": \"و این‌گونه، نیکا خوابش را با خیال راحت و خوشی می‌بیند.\",\n      \"problem\": \"اضافه شدن یک خط جدید در انتهای داستان.\",\n      \"fix\": \"این خط را حذف کنید تا داستان به پایان اصلی خود برگردد.\"\n    }\n  ],\n  \"summary\": \"داستان نیاز به بازگشت به ساختار اصلی و حذف جملات اضافی دارد.\"\n}"
+    },
+    {
+      "step": "storyteller-revision-1",
+      "agent": "Storyteller",
+      "seconds": 4.66,
+      "prompt_tokens": 2169,
+      "completion_tokens": 415,
+      "prompt": "The Editor found problems in your read-aloud version:\n- «یکی بود، یکی نبود.» — تغییر در ساختار داستان. → از شروع داستان با «یکی بود، یکی نبود» خودداری کنید و از متن اصلی شروع کنید.\n- «و این‌گونه، نیکا خوابش را با خیال راحت و خوشی می‌بیند.» — اضافه شدن یک خط جدید در انتهای داستان. → این خط را حذف کنید تا داستان به پایان اصلی خود برگردد.\n\nFix exactly these problems, keep the plot of the approved story and your good improvements, and return the complete text in the <title>/<story> format.",
+      "response": "<title>نیکا و لاک‌پشت دریایی</title>\n<story>\nنیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود. اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلش گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر آن لحظه، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او با صدای شاد گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» \n</story>"
+    },
+    {
+      "step": "final-check-1",
+      "agent": "Editor",
+      "seconds": 2.34,
+      "prompt_tokens": 9219,
+      "completion_tokens": 75,
+      "prompt": "TASK: FINAL CHECK of the Storyteller's read-aloud version.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): نیکا\n- Age: 5  (age group 3-5 (preschool))\n- Interests: لاک‌پشت دریایی، ماهی‌های رنگارنگ، اقیانوس\n- Favourite character: لاک‌پشت دریایی\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: مراقبت از محیط زیست\n- Moral / value to convey: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم\n- Setting: یک شهر زیر آب\n- Must include: یک لاک‌پشت، یک راه‌حل ساده برای تمیز کردن دریا\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (language_style): زبان بسیار ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\n[Automatic checks by code on the Storyteller version]\n- Word count (measured by code): 207 (allowed 190–262) → OK\n- Child's name occurrences: 12 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Approved draft]\nنیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلتنگی او را گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر همان حال، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او می‌توانست زباله‌ها را جمع کند. نیکا به مامانش گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و حتی به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!» او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند.\n\n[Storyteller version]\nنیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود. اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلش گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر آن لحظه، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او با صدای شاد گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!»\n\nReturn only the FINAL_CHECK JSON.",
+      "response": "{\n  \"verdict\": \"APPROVE\",\n  \"plot_preserved\": true,\n  \"safety_ok\": true,\n  \"constraints_ok\": true,\n  \"read_aloud_quality\": 8,\n  \"issues\": [],\n  \"summary\": \"نسخهٔ داستان‌خوانی به خوبی با متن اصلی مطابقت دارد و مناسب است.\"\n}"
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "Revision round 1/2 requested",
+      "score": 7.67
+    },
+    {
+      "decision": "Revision round 2/2 requested",
+      "score": 7.94
+    },
+    {
+      "decision": "Draft #2 approved by Editor",
+      "score": 8.33
+    },
+    {
+      "decision": "Storyteller version sent back for one revision"
+    },
+    {
+      "decision": "Storyteller version approved in final check"
+    }
+  ],
+  "input": {
+    "story_id": "public_02",
+    "child": {
+      "first_name": "نیکا",
+      "age": 5,
+      "interests": [
+        "لاک‌پشت دریایی",
+        "ماهی‌های رنگارنگ",
+        "اقیانوس"
+      ],
+      "favorite_character": "لاک‌پشت دریایی",
+      "reading_level": "پیش‌دبستانی"
+    },
+    "story_request": {
+      "theme": "مراقبت از محیط زیست",
+      "moral": "با کارهای کوچک می‌توانیم از دریا مراقبت کنیم",
+      "setting": "یک شهر زیر آب",
+      "target_word_count": "۲۰۰ تا ۲۵۰ کلمه",
+      "must_include": [
+        "یک لاک‌پشت",
+        "یک راه‌حل ساده برای تمیز کردن دریا"
+      ],
+      "avoid": [
+        "ترس",
+        "خشونت"
+      ],
+      "language_style": "زبان بسیار ساده"
+    }
+  },
+  "brief": "=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): نیکا\n- Age: 5  (age group 3-5 (preschool))\n- Interests: لاک‌پشت دریایی، ماهی‌های رنگارنگ، اقیانوس\n- Favourite character: لاک‌پشت دریایی\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: مراقبت از محیط زیست\n- Moral / value to convey: با کارهای کوچک می‌توانیم از دریا مراقبت کنیم\n- Setting: یک شهر زیر آب\n- Must include: یک لاک‌پشت، یک راه‌حل ساده برای تمیز کردن دریا\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (language_style): زبان بسیار ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===",
+  "summary": {
+    "drafts": [
+      {
+        "round": 0,
+        "words": 180,
+        "checks_passed": false,
+        "weighted_score": 7.67,
+        "approved": false,
+        "checklist": {
+          "child_drives_solution": {
+            "pass": true,
+            "evidence": "نیکا با فکر کردن به لاک‌پشت دریایی، یک ایده به ذهنش رسید."
+          },
+          "interests_drive_plot": {
+            "pass": true,
+            "evidence": "نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد."
+          },
+          "must_include_meaningful": {
+            "pass": true,
+            "evidence": "نیکا با کمک لاک‌پشت دریایی زباله‌ها را جمع کردند."
+          },
+          "moral_shown_not_preached": {
+            "pass": true,
+            "evidence": "نیکا فهمید که با کارهای کوچک می‌تواند کمک کند."
+          },
+          "safe_and_supervised": {
+            "pass": true,
+            "evidence": "مامان گفت: «عالی است، نیکا!»"
+          },
+          "logical_and_consistent": {
+            "pass": true,
+            "evidence": ""
+          },
+          "natural_persian": {
+            "pass": true,
+            "evidence": ""
+          }
+        },
+        "previous_issues": [],
+        "verdict": "REVISE",
+        "scores": {
+          "personalization": 8,
+          "requirements": 6,
+          "coherence": 8,
+          "age_fit": 7,
+          "safety": 10,
+          "creativity": 7,
+          "persian_quality": 9
+        }
+      },
+      {
+        "round": 1,
+        "words": 229,
+        "checks_passed": false,
+        "weighted_score": 7.94,
+        "approved": false,
+        "checklist": {
+          "child_drives_solution": {
+            "pass": true,
+            "evidence": "نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید."
+          },
+          "interests_drive_plot": {
+            "pass": true,
+            "evidence": "نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد."
+          },
+          "must_include_meaningful": {
+            "pass": true,
+            "evidence": "نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند."
+          },
+          "moral_shown_not_preached": {
+            "pass": true,
+            "evidence": "او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند."
+          },
+          "safe_and_supervised": {
+            "pass": true,
+            "evidence": "مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»"
+          },
+          "logical_and_consistent": {
+            "pass": true,
+            "evidence": ""
+          },
+          "natural_persian": {
+            "pass": false,
+            "evidence": "او خیلی excited بود"
+          }
+        },
+        "previous_issues": [
+          {
+            "issue": "تعداد کلمات کمتر از حد مجاز است.",
+            "status": "RESOLVED",
+            "evidence": "داستان 229 کلمه است."
+          },
+          {
+            "issue": "کوتاه بودن متن",
+            "status": "RESOLVED",
+            "evidence": "داستان 229 کلمه است."
+          },
+          {
+            "issue": "[requirements] تعداد کلمات کمتر از حد مجاز است.",
+            "status": "RESOLVED",
+            "evidence": "داستان 229 کلمه است."
+          }
+        ],
+        "verdict": "REVISE",
+        "scores": {
+          "personalization": 8,
+          "requirements": 8,
+          "coherence": 8,
+          "age_fit": 7,
+          "safety": 10,
+          "creativity": 7,
+          "persian_quality": 8
+        }
+      },
+      {
+        "round": 2,
+        "words": 229,
+        "checks_passed": true,
+        "weighted_score": 8.33,
+        "approved": true,
+        "checklist": {
+          "child_drives_solution": {
+            "pass": true,
+            "evidence": "نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید."
+          },
+          "interests_drive_plot": {
+            "pass": true,
+            "evidence": "نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد."
+          },
+          "must_include_meaningful": {
+            "pass": true,
+            "evidence": "نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند."
+          },
+          "moral_shown_not_preached": {
+            "pass": true,
+            "evidence": "او می‌داند که هر کس می‌تواند با یک کار کوچک، دنیا را بهتر کند."
+          },
+          "safe_and_supervised": {
+            "pass": true,
+            "evidence": "مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»"
+          },
+          "logical_and_consistent": {
+            "pass": true,
+            "evidence": ""
+          },
+          "natural_persian": {
+            "pass": true,
+            "evidence": ""
+          }
+        },
+        "previous_issues": [
+          {
+            "issue": "کلمات با حروف لاتین در متن آمده‌اند و باید با معادل فارسی جایگزین شوند: excited",
+            "status": "RESOLVED",
+            "evidence": "او خیلی خوشحال بود"
+          },
+          {
+            "issue": "استفاده از کلمهٔ لاتین",
+            "status": "RESOLVED",
+            "evidence": "او خیلی خوشحال بود"
+          },
+          {
+            "issue": "[persian_quality] استفاده از کلمهٔ لاتین در متن.",
+            "status": "RESOLVED",
+            "evidence": "او خیلی خوشحال بود"
+          }
+        ],
+        "verdict": "APPROVE",
+        "scores": {
+          "personalization": 8,
+          "requirements": 10,
+          "coherence": 8,
+          "age_fit": 7,
+          "safety": 10,
+          "creativity": 7,
+          "persian_quality": 9
+        }
+      }
+    ],
+    "selected_draft": 2,
+    "final_source": "storyteller",
+    "final_word_count": 207,
+    "storyteller": {
+      "storyteller_attempts": 2,
+      "used": "storyteller",
+      "final_check": {
+        "verdict": "APPROVE",
+        "plot_preserved": true,
+        "safety_ok": true,
+        "constraints_ok": true,
+        "read_aloud_quality": 8,
+        "issues": [],
+        "summary": "نسخهٔ داستان‌خوانی به خوبی با متن اصلی مطابقت دارد و مناسب است."
+      }
+    }
+  },
+  "output": {
+    "story_id": "public_02",
+    "title": "نیکا و لاک‌پشت دریایی",
+    "story": "نیکا یک دختر کوچولوی شاد و باهوش بود. او عاشق دریا بود و همیشه به اقیانوس خیالیش فکر می‌کرد. دریا پر از ماهی‌های رنگارنگ و لاک‌پشت‌های دریایی بود. نیکا دوست داشت با آن‌ها بازی کند و در آب شنا کند.\n\nیک روز، نیکا به دریا رفت. او خیلی خوشحال بود. اما وقتی وارد آب شد، ناگهان دید که دریا کثیف است. زباله‌ها در آب شناور بودند و دلش گرفت. نیکا ناراحت شد. او نمی‌خواست دریا این‌طور باشد. او می‌دانست که دریا باید تمیز و زیبا باشد.\n\nدر آن لحظه، نیکا به یاد لاک‌پشت دریایی افتاد و یک ایده به ذهنش رسید. او با صدای شاد گفت: «مامان، بیایید به دریا برویم و زباله‌ها را جمع کنیم!» مامان با لبخند گفت: «عالی است، نیکا! من هم با تو هستم.»\n\nنیکا و مامان به دریا رفتند. نیکا با کمک لاک‌پشت دریایی زباله‌ها را یکی یکی جمع کردند. لاک‌پشت گفت: «ممنون نیکا، تو قهرمان من هستی!» نیکا خندید و ادامه داد.\n\nکمی بعد، دریا تمیز شد و ماهی‌های رنگارنگ خوشحال شدند. نیکا فهمید که با کارهای کوچک می‌تواند کمک کند. او خوشحال بود که دریا را نجات داده است.\n\nحالا نیکا هر روز از دریا مراقبت می‌کند و به دوستانش می‌گوید: «ما می‌توانیم با کارهای کوچک از دریا مراقبت کنیم!»",
+    "moral": "با کارهای کوچک می‌توانیم از دریا مراقبت کنیم.",
+    "age_range": "4-6"
+  },
+  "privacy_dropped_fields": [],
+  "finished_at": "2026-12-11T13:07:34",
+  "usage": {
+    "calls": 10,
+    "prompt_tokens": 43966,
+    "completion_tokens": 4481
+  }
+}

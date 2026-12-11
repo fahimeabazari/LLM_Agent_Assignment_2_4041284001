@@ -1,0 +1,227 @@
+{
+  "story_id": "public_08",
+  "model": "gpt-4o-mini",
+  "started_at": "2026-12-06T18:25:29",
+  "events": [
+    {
+      "step": "draft-0",
+      "agent": "Author",
+      "seconds": 4.82,
+      "prompt_tokens": 2001,
+      "completion_tokens": 493,
+      "prompt": "=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): امیرعلی\n- Age: 5  (age group 3-5 (preschool))\n- Interests: قطار، ایستگاه، سفر\n- Favourite character: قطار مهربان\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: کمک به دوست و کنار آمدن با تجربه جدید\n- Moral / value to convey: تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند\n- Setting: سفر با قطار\n- Must include: یک دوست تازه، یک مسئله ساده در سفر\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (tone): لحن آرامش‌بخش و ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\nWrite the FIRST DRAFT of this story now. Plan carefully so that every requirement, every must-include element and every interest is used meaningfully.\nLENGTH PLAN: about 225 words (allowed 190–262). Write about 5 paragraphs of roughly 40–50 words each, written as full scenes, not summaries. First drafts are usually far too short; a draft under the minimum is rejected automatically.\nReply strictly in the required <plan>/<title>/<moral>/<characters>/<story> format.",
+      "response": "<plan>\nامیرعلی می‌خواهد با قطار مهربان به سفر برود. او در ایستگاه با یک دوست جدید به نام مهدی آشنا می‌شود. در حین سفر، قطار مهربان متوقف می‌شود و امیرعلی نگران می‌شود. اما او تصمیم می‌گیرد از مهدی کمک بگیرد. با همکاری هم، آنها می‌فهمند که قطار در حال تعمیر است. این تجربه به آنها نشان می‌دهد که کمک همدیگر سفر را آسان‌تر می‌کند. \n</plan>\n<title>سفر با قطار مهربان</title>\n<moral>تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند.</moral>\n<characters>امیرعلی، قطار مهربان، مهدی</characters>\n<story>\nامیرعلی در ایستگاه قطار ایستاده بود. او خیلی خوشحال بود. به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت.\n\nناگهان امیرعلی یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او گفت. «سلام! من هم مهدی هستم!» مهدی جواب داد.\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صداهای جالبی می‌زد: «تیک‌تیک، تیک‌تیک!» امیرعلی و مهدی خیلی خوشحال بودند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد. «چرا قطار متوقف شده؟» او پرسید. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند و خندیدند. بعد از مدتی، قطار دوباره حرکت کرد. امیرعلی گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» \n</story>"
+    },
+    {
+      "step": "review-0",
+      "agent": "Editor",
+      "seconds": 3.33,
+      "prompt_tokens": 2619,
+      "completion_tokens": 295,
+      "prompt": "TASK: REVIEW\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): امیرعلی\n- Age: 5  (age group 3-5 (preschool))\n- Interests: قطار، ایستگاه، سفر\n- Favourite character: قطار مهربان\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: کمک به دوست و کنار آمدن با تجربه جدید\n- Moral / value to convey: تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند\n- Setting: سفر با قطار\n- Must include: یک دوست تازه، یک مسئله ساده در سفر\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (tone): لحن آرامش‌بخش و ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\n[Automatic checks by code]\n- Word count (measured by code): 158 (allowed 190–262) → OUT OF RANGE\n- Child's name occurrences: 7 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Draft]\nTitle: سفر با قطار مهربان\nMoral: تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند.\n\nامیرعلی در ایستگاه قطار ایستاده بود. او خیلی خوشحال بود. به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت.\n\nناگهان امیرعلی یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او گفت. «سلام! من هم مهدی هستم!» مهدی جواب داد.\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صداهای جالبی می‌زد: «تیک‌تیک، تیک‌تیک!» امیرعلی و مهدی خیلی خوشحال بودند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد. «چرا قطار متوقف شده؟» او پرسید. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند و خندیدند. بعد از مدتی، قطار دوباره حرکت کرد. امیرعلی گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!»\n\nReturn only the REVIEW JSON.",
+      "response": "{\n  \"verdict\": \"REVISE\",\n  \"checklist\": {\n    \"child_drives_solution\": true,\n    \"interests_drive_plot\": true,\n    \"must_include_meaningful\": true,\n    \"moral_shown_not_preached\": true,\n    \"safe_and_supervised\": true,\n    \"logical_and_consistent\": true,\n    \"natural_persian\": true\n  },\n  \"scores\": {\n    \"personalization\": 8,\n    \"requirements\": 6,\n    \"coherence\": 7,\n    \"age_fit\": 8,\n    \"safety\": 10,\n    \"creativity\": 7,\n    \"persian_quality\": 9\n  },\n  \"critical_issues\": [\n    \"Length is outside the allowed range.\"\n  ],\n  \"issues\": [\n    {\n      \"category\": \"requirements\",\n      \"quote\": \"158\",\n      \"problem\": \"تعداد کلمات کمتر از حد مجاز است.\",\n      \"fix\": \"حداقل 190 کلمه در داستان اضافه کنید تا در محدوده مجاز قرار گیرد.\"\n    }\n  ],\n  \"strengths\": [\n    \"داستان شخصیت‌های دوست‌داشتنی دارد.\",\n    \"لحن آرامش‌بخش و ساده است.\",\n    \"محتوا با موضوع کمک به دوست همخوانی دارد.\"\n  ],\n  \"summary\": \"داستان نیاز به افزایش تعداد کلمات دارد.\"\n}"
+    },
+    {
+      "step": "revision-1",
+      "agent": "Author",
+      "seconds": 5.69,
+      "prompt_tokens": 2785,
+      "completion_tokens": 665,
+      "prompt": "REVISION REQUEST 1/2 from the Editor.\n\nEditor summary: داستان نیاز به افزایش تعداد کلمات دارد.\nScores: personalization=8, requirements=6, coherence=7, age_fit=8, safety=10, creativity=7, persian_quality=9\n\nCRITICAL ISSUES (must fix):\n  1. داستان 158 کلمه است؛ باید بین 190 تا 262 کلمه باشد. حدود 52 کلمه با جزئیات معنادار (نه پرگویی) اضافه کن.\n  2. Length is outside the allowed range.\n\nISSUES TO FIX:\n  1. [requirements] «158»\n     problem: تعداد کلمات کمتر از حد مجاز است.\n     fix: حداقل 190 کلمه در داستان اضافه کنید تا در محدوده مجاز قرار گیرد.\n\nKEEP THESE STRENGTHS:\n  - داستان شخصیت‌های دوست‌داشتنی دارد.\n  - لحن آرامش‌بخش و ساده است.\n  - محتوا با موضوع کمک به دوست همخوانی دارد.\n\nYour previous draft had 158 words; the revised story must have 190–262 words.\nRewrite the COMPLETE story so that every critical issue and every listed issue is fixed, keep the strengths, respect the STORY BRIEF and the allowed word range. Reply strictly in the required <plan>/<title>/<moral>/<characters>/<story> format.",
+      "response": "<plan>\nامیرعلی می‌خواهد با قطار مهربان به سفر برود و از این تجربه لذت ببرد. او در ایستگاه با یک دوست جدید به نام مهدی آشنا می‌شود. در حین سفر، قطار مهربان متوقف می‌شود و امیرعلی نگران می‌شود. اما او تصمیم می‌گیرد از مهدی کمک بگیرد. با همکاری هم، آنها می‌فهمند که قطار در حال تعمیر است. این تجربه به آنها نشان می‌دهد که کمک همدیگر سفر را آسان‌تر و خوشایندتر می‌کند. \n</plan>\n<title>سفر با قطار مهربان</title>\n<moral>تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند.</moral>\n<characters>امیرعلی، قطار مهربان، مهدی</characters>\n<story>\nامیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی بود و خورشید می‌تابید. او خیلی خوشحال بود و به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و با چشمانش برق شادی را نشان داد.\n\nناگهان، امیرعلی یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او گفت. مهدی به او لبخند زد و گفت: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صداهای جالبی می‌زد: «تیک‌تیک، تیک‌تیک!» صدای حرکت قطار مثل موسیقی شادی برای آنها بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد. \n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد و دقت کرد. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است. \n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند، قصه تعریف کردند و خندیدند. در این حین، امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی هم با چشمان درخشان گفت: «بله! این سفر را خیلی خاطره‌انگیز می‌کند!» \n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.\n</story>"
+    },
+    {
+      "step": "review-1",
+      "agent": "Editor",
+      "seconds": 3.5,
+      "prompt_tokens": 3801,
+      "completion_tokens": 240,
+      "prompt": "TASK: REVIEW (revised draft #1). First verify whether each issue from your previous review was fixed.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): امیرعلی\n- Age: 5  (age group 3-5 (preschool))\n- Interests: قطار، ایستگاه، سفر\n- Favourite character: قطار مهربان\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: کمک به دوست و کنار آمدن با تجربه جدید\n- Moral / value to convey: تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند\n- Setting: سفر با قطار\n- Must include: یک دوست تازه، یک مسئله ساده در سفر\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (tone): لحن آرامش‌بخش و ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\n[Automatic checks by code]\n- Word count (measured by code): 251 (allowed 190–262) → OK\n- Child's name occurrences: 8 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Draft]\nTitle: سفر با قطار مهربان\nMoral: تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند.\n\nامیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی بود و خورشید می‌تابید. او خیلی خوشحال بود و به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و با چشمانش برق شادی را نشان داد.\n\nناگهان، امیرعلی یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او گفت. مهدی به او لبخند زد و گفت: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صداهای جالبی می‌زد: «تیک‌تیک، تیک‌تیک!» صدای حرکت قطار مثل موسیقی شادی برای آنها بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد و دقت کرد. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند، قصه تعریف کردند و خندیدند. در این حین، امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی هم با چشمان درخشان گفت: «بله! این سفر را خیلی خاطره‌انگیز می‌کند!»\n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.\n\nReturn only the REVIEW JSON.",
+      "response": "{\n  \"verdict\": \"APPROVE\",\n  \"checklist\": {\n    \"child_drives_solution\": true,\n    \"interests_drive_plot\": true,\n    \"must_include_meaningful\": true,\n    \"moral_shown_not_preached\": true,\n    \"safe_and_supervised\": true,\n    \"logical_and_consistent\": true,\n    \"natural_persian\": true\n  },\n  \"scores\": {\n    \"personalization\": 9,\n    \"requirements\": 10,\n    \"coherence\": 9,\n    \"age_fit\": 9,\n    \"safety\": 10,\n    \"creativity\": 9,\n    \"persian_quality\": 10\n  },\n  \"critical_issues\": [],\n  \"issues\": [],\n  \"strengths\": [\n    \"داستان به خوبی شخصیت‌های امیرعلی و مهدی را توسعه می‌دهد.\",\n    \"لحن آرامش‌بخش و مثبت داستان به خوبی حفظ شده است.\",\n    \"محتوا با موضوع کمک به دوست و تجربه‌های جدید همخوانی دارد.\"\n  ],\n  \"summary\": \"داستان اکنون آماده انتشار است.\"\n}"
+    },
+    {
+      "step": "storyteller",
+      "agent": "Storyteller",
+      "seconds": 5.18,
+      "prompt_tokens": 1544,
+      "completion_tokens": 473,
+      "prompt": "=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): امیرعلی\n- Age: 5  (age group 3-5 (preschool))\n- Interests: قطار، ایستگاه، سفر\n- Favourite character: قطار مهربان\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: کمک به دوست و کنار آمدن با تجربه جدید\n- Moral / value to convey: تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند\n- Setting: سفر با قطار\n- Must include: یک دوست تازه، یک مسئله ساده در سفر\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (tone): لحن آرامش‌بخش و ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\nBelow is the Editor-APPROVED story. Turn it into a warm read-aloud narrative.\nThe approved draft has 251 words. Your version must stay between 190 and 262 words.\nLOCKED character names (copy exactly): امیرعلی، قطار مهربان، مهدی\n\n[Approved title] سفر با قطار مهربان\n\n[Approved story]\nامیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی بود و خورشید می‌تابید. او خیلی خوشحال بود و به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و با چشمانش برق شادی را نشان داد.\n\nناگهان، امیرعلی یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او گفت. مهدی به او لبخند زد و گفت: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صداهای جالبی می‌زد: «تیک‌تیک، تیک‌تیک!» صدای حرکت قطار مثل موسیقی شادی برای آنها بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد و دقت کرد. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند، قصه تعریف کردند و خندیدند. در این حین، امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی هم با چشمان درخشان گفت: «بله! این سفر را خیلی خاطره‌انگیز می‌کند!»\n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.\n\nReply strictly in the <title>/<story> format.",
+      "response": "<title>سفر با قطار مهربان</title>\n<story>\nامیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی و روشن بود. خورشید گرم و دوستانه می‌تابید. او با شوق به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و چشمانش پر از شادی شد.\n\nناگهان، او یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او با خوشحالی گفت. مهدی لبخند زد و پاسخ داد: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صدای «تیک‌تیک، تیک‌تیک!» جالبی می‌زد. این صدا مثل موسیقی شادی برای آنها بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد. مهدی با آرامش گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند و قصه تعریف کردند. امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی با چشمان درخشان گفت: «بله! این سفر را خیلی خاص می‌کند!»\n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.\n</story>"
+    },
+    {
+      "step": "final-check-0",
+      "agent": "Editor",
+      "seconds": 4.88,
+      "prompt_tokens": 5365,
+      "completion_tokens": 299,
+      "prompt": "TASK: FINAL CHECK of the Storyteller's read-aloud version.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): امیرعلی\n- Age: 5  (age group 3-5 (preschool))\n- Interests: قطار، ایستگاه، سفر\n- Favourite character: قطار مهربان\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: کمک به دوست و کنار آمدن با تجربه جدید\n- Moral / value to convey: تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند\n- Setting: سفر با قطار\n- Must include: یک دوست تازه، یک مسئله ساده در سفر\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (tone): لحن آرامش‌بخش و ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\n[Automatic checks by code on the Storyteller version]\n- Word count (measured by code): 245 (allowed 190–262) → OK\n- Child's name occurrences: 7 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Approved draft]\nامیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی بود و خورشید می‌تابید. او خیلی خوشحال بود و به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و با چشمانش برق شادی را نشان داد.\n\nناگهان، امیرعلی یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او گفت. مهدی به او لبخند زد و گفت: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صداهای جالبی می‌زد: «تیک‌تیک، تیک‌تیک!» صدای حرکت قطار مثل موسیقی شادی برای آنها بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد و دقت کرد. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند، قصه تعریف کردند و خندیدند. در این حین، امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی هم با چشمان درخشان گفت: «بله! این سفر را خیلی خاطره‌انگیز می‌کند!»\n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.\n\n[Storyteller version]\nامیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی و روشن بود. خورشید گرم و دوستانه می‌تابید. او با شوق به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و چشمانش پر از شادی شد.\n\nناگهان، او یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او با خوشحالی گفت. مهدی لبخند زد و پاسخ داد: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صدای «تیک‌تیک، تیک‌تیک!» جالبی می‌زد. این صدا مثل موسیقی شادی برای آنها بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد. مهدی با آرامش گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند و قصه تعریف کردند. امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی با چشمان درخشان گفت: «بله! این سفر را خیلی خاص می‌کند!»\n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.\n\nReturn only the FINAL_CHECK JSON.",
+      "response": "{\n  \"verdict\": \"REVISE\",\n  \"plot_preserved\": true,\n  \"safety_ok\": true,\n  \"constraints_ok\": true,\n  \"read_aloud_quality\": 8,\n  \"issues\": [\n    {\n      \"quote\": \"خورشید گرم و دوستانه می‌تابید.\",\n      \"problem\": \"Persian\",\n      \"fix\": \"از واژه‌های توصیفی مانند «دوستانه» پرهیز کنید و از کلمات ساده‌تر استفاده کنید.\"\n    },\n    {\n      \"quote\": \"این صدا مثل موسیقی شادی برای آنها بود.\",\n      \"problem\": \"Persian\",\n      \"fix\": \"از توصیف‌های غیرضروری پرهیز کنید و جمله را ساده‌تر کنید.\"\n    },\n    {\n      \"quote\": \"مهدی با آرامش گفت:\",\n      \"problem\": \"Persian\",\n      \"fix\": \"از توصیف‌های اضافی مانند «با آرامش» پرهیز کنید و جمله را ساده‌تر کنید.\"\n    },\n    {\n      \"quote\": \"این سفر را خیلی خاص می‌کند!\",\n      \"problem\": \"Persian\",\n      \"fix\": \"به‌جای «خاص»، از واژه‌ای ساده‌تر مانند «خاطره‌انگیز» استفاده کنید.\"\n    }\n  ],\n  \"summary\": \"داستان به خوبی حفظ شده است، اما نیاز به ساده‌سازی برخی جملات دارد.\"\n}"
+    },
+    {
+      "step": "storyteller-revision-1",
+      "agent": "Storyteller",
+      "seconds": 4.25,
+      "prompt_tokens": 2223,
+      "completion_tokens": 471,
+      "prompt": "The Editor found problems in your read-aloud version:\n- «خورشید گرم و دوستانه می‌تابید.» — Persian → از واژه‌های توصیفی مانند «دوستانه» پرهیز کنید و از کلمات ساده‌تر استفاده کنید.\n- «این صدا مثل موسیقی شادی برای آنها بود.» — Persian → از توصیف‌های غیرضروری پرهیز کنید و جمله را ساده‌تر کنید.\n- «مهدی با آرامش گفت:» — Persian → از توصیف‌های اضافی مانند «با آرامش» پرهیز کنید و جمله را ساده‌تر کنید.\n- «این سفر را خیلی خاص می‌کند!» — Persian → به‌جای «خاص»، از واژه‌ای ساده‌تر مانند «خاطره‌انگیز» استفاده کنید.\n\nFix exactly these problems, keep the plot of the approved story and your good improvements, and return the complete text in the <title>/<story> format.",
+      "response": "<title>سفر با قطار مهربان</title>\n<story>\nامیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی و روشن بود. خورشید گرم می‌تابید. او با شوق به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و چشمانش پر از شادی شد.\n\nناگهان، او یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او با خوشحالی گفت. مهدی لبخند زد و پاسخ داد: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صدای «تیک‌تیک، تیک‌تیک!» جالبی می‌زد. این صدا برای آنها شادی‌آور بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند و قصه تعریف کردند. امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی با چشمان درخشان گفت: «بله! این سفر را خیلی خاطره‌انگیز می‌کند!»\n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.\n</story>"
+    },
+    {
+      "step": "final-check-1",
+      "agent": "Editor",
+      "seconds": 12.96,
+      "prompt_tokens": 6986,
+      "completion_tokens": 237,
+      "prompt": "TASK: FINAL CHECK of the Storyteller's read-aloud version.\n\n=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): امیرعلی\n- Age: 5  (age group 3-5 (preschool))\n- Interests: قطار، ایستگاه، سفر\n- Favourite character: قطار مهربان\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: کمک به دوست و کنار آمدن با تجربه جدید\n- Moral / value to convey: تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند\n- Setting: سفر با قطار\n- Must include: یک دوست تازه، یک مسئله ساده در سفر\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (tone): لحن آرامش‌بخش و ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===\n\n[Automatic checks by code on the Storyteller version]\n- Word count (measured by code): 239 (allowed 190–262) → OK\n- Child's name occurrences: 7 → OK\n- Avoid-list terms literally found: none\n- Latin-script words: none\n\n[Approved draft]\nامیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی بود و خورشید می‌تابید. او خیلی خوشحال بود و به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و با چشمانش برق شادی را نشان داد.\n\nناگهان، امیرعلی یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او گفت. مهدی به او لبخند زد و گفت: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صداهای جالبی می‌زد: «تیک‌تیک، تیک‌تیک!» صدای حرکت قطار مثل موسیقی شادی برای آنها بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد و دقت کرد. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند، قصه تعریف کردند و خندیدند. در این حین، امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی هم با چشمان درخشان گفت: «بله! این سفر را خیلی خاطره‌انگیز می‌کند!»\n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.\n\n[Storyteller version]\nامیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی و روشن بود. خورشید گرم می‌تابید. او با شوق به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و چشمانش پر از شادی شد.\n\nناگهان، او یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او با خوشحالی گفت. مهدی لبخند زد و پاسخ داد: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صدای «تیک‌تیک، تیک‌تیک!» جالبی می‌زد. این صدا برای آنها شادی‌آور بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند و قصه تعریف کردند. امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی با چشمان درخشان گفت: «بله! این سفر را خیلی خاطره‌انگیز می‌کند!»\n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.\n\nReturn only the FINAL_CHECK JSON.",
+      "response": "{\n  \"verdict\": \"REVISE\",\n  \"plot_preserved\": true,\n  \"safety_ok\": true,\n  \"constraints_ok\": true,\n  \"read_aloud_quality\": 7,\n  \"issues\": [\n    {\n      \"quote\": \"آسمان آبی و روشن بود.\",\n      \"problem\": \"Persian\",\n      \"fix\": \"از توصیف‌های غیرضروری مانند «روشن» پرهیز کنید و جمله را ساده‌تر کنید.\"\n    },\n    {\n      \"quote\": \"خورشید گرم می‌تابید.\",\n      \"problem\": \"Persian\",\n      \"fix\": \"به‌جای «گرم»، از واژه‌ای ساده‌تر مانند «می‌تابید» استفاده کنید.\"\n    },\n    {\n      \"quote\": \"این صدا برای آنها شادی‌آور بود.\",\n      \"problem\": \"Persian\",\n      \"fix\": \"از توصیف‌های اضافی پرهیز کنید و جمله را ساده‌تر کنید.\"\n    }\n  ],\n  \"summary\": \"داستان به خوبی حفظ شده است، اما نیاز به ساده‌سازی برخی جملات دارد.\"\n}"
+    }
+  ],
+  "decisions": [
+    {
+      "decision": "Revision round 1/2 requested",
+      "score": 7.67
+    },
+    {
+      "decision": "Draft #1 approved by Editor",
+      "score": 9.33
+    },
+    {
+      "decision": "Storyteller version sent back for one revision"
+    },
+    {
+      "decision": "Storyteller version accepted (plot & safety OK, only minor remarks)"
+    }
+  ],
+  "input": {
+    "story_id": "public_08",
+    "child": {
+      "first_name": "امیرعلی",
+      "age": 5,
+      "interests": [
+        "قطار",
+        "ایستگاه",
+        "سفر"
+      ],
+      "favorite_character": "قطار مهربان",
+      "reading_level": "پیش‌دبستانی"
+    },
+    "story_request": {
+      "theme": "کمک به دوست و کنار آمدن با تجربه جدید",
+      "moral": "تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند",
+      "setting": "سفر با قطار",
+      "target_word_count": "200-250",
+      "must_include": [
+        "یک دوست تازه",
+        "یک مسئله ساده در سفر"
+      ],
+      "avoid": [
+        "ترس",
+        "خشونت"
+      ],
+      "tone": "لحن آرامش‌بخش و ساده"
+    }
+  },
+  "brief": "=== STORY BRIEF ===\nStory language: Persian (Farsi)\n\n[Child profile]\n- First name (protagonist): امیرعلی\n- Age: 5  (age group 3-5 (preschool))\n- Interests: قطار، ایستگاه، سفر\n- Favourite character: قطار مهربان\n- Reading level: پیش‌دبستانی\n\n[Story request]\n- Theme: کمک به دوست و کنار آمدن با تجربه جدید\n- Moral / value to convey: تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند\n- Setting: سفر با قطار\n- Must include: یک دوست تازه، یک مسئله ساده در سفر\n- Must avoid (never mention, not even negated): ترس، خشونت\n- Extra requirement (tone): لحن آرامش‌بخش و ساده\n\n[Length]\n- Target: about 225 words; allowed range: 190–262 words.\n\n[Language rules for age group 3-5 (preschool)]\n- Very short sentences, mostly 5–8 words; one idea per sentence.\n- Only concrete, everyday words a preschooler hears at home; no abstract or bookish words.\n- One simple problem; at most 3 named characters; a straight, linear timeline.\n- Gentle repetition, a small refrain and sound words are welcome.\n- Only very soft tension; the world always feels safe and cosy.\n=== END OF BRIEF ===",
+  "summary": {
+    "drafts": [
+      {
+        "round": 0,
+        "words": 158,
+        "checks_passed": false,
+        "weighted_score": 7.67,
+        "approved": false,
+        "checklist": {
+          "child_drives_solution": true,
+          "interests_drive_plot": true,
+          "must_include_meaningful": true,
+          "moral_shown_not_preached": true,
+          "safe_and_supervised": true,
+          "logical_and_consistent": true,
+          "natural_persian": true
+        },
+        "verdict": "REVISE",
+        "scores": {
+          "personalization": 8,
+          "requirements": 6,
+          "coherence": 7,
+          "age_fit": 8,
+          "safety": 10,
+          "creativity": 7,
+          "persian_quality": 9
+        }
+      },
+      {
+        "round": 1,
+        "words": 251,
+        "checks_passed": true,
+        "weighted_score": 9.33,
+        "approved": true,
+        "checklist": {
+          "child_drives_solution": true,
+          "interests_drive_plot": true,
+          "must_include_meaningful": true,
+          "moral_shown_not_preached": true,
+          "safe_and_supervised": true,
+          "logical_and_consistent": true,
+          "natural_persian": true
+        },
+        "verdict": "APPROVE",
+        "scores": {
+          "personalization": 9,
+          "requirements": 10,
+          "coherence": 9,
+          "age_fit": 9,
+          "safety": 10,
+          "creativity": 9,
+          "persian_quality": 10
+        }
+      }
+    ],
+    "selected_draft": 1,
+    "final_source": "storyteller",
+    "final_word_count": 239,
+    "storyteller": {
+      "storyteller_attempts": 2,
+      "used": "storyteller",
+      "final_check": {
+        "verdict": "REVISE",
+        "plot_preserved": true,
+        "safety_ok": true,
+        "constraints_ok": true,
+        "read_aloud_quality": 7,
+        "issues": [
+          {
+            "quote": "آسمان آبی و روشن بود.",
+            "problem": "Persian",
+            "fix": "از توصیف‌های غیرضروری مانند «روشن» پرهیز کنید و جمله را ساده‌تر کنید."
+          },
+          {
+            "quote": "خورشید گرم می‌تابید.",
+            "problem": "Persian",
+            "fix": "به‌جای «گرم»، از واژه‌ای ساده‌تر مانند «می‌تابید» استفاده کنید."
+          },
+          {
+            "quote": "این صدا برای آنها شادی‌آور بود.",
+            "problem": "Persian",
+            "fix": "از توصیف‌های اضافی پرهیز کنید و جمله را ساده‌تر کنید."
+          }
+        ],
+        "summary": "داستان به خوبی حفظ شده است، اما نیاز به ساده‌سازی برخی جملات دارد."
+      }
+    }
+  },
+  "output": {
+    "story_id": "public_08",
+    "title": "سفر با قطار مهربان",
+    "story": "امیرعلی در ایستگاه قطار ایستاده بود. آسمان آبی و روشن بود. خورشید گرم می‌تابید. او با شوق به قطار مهربان نگاه می‌کرد. «امیدوارم سفر خوبی داشته باشیم!» گفت و چشمانش پر از شادی شد.\n\nناگهان، او یک دوست جدید به نام مهدی را دید. مهدی هم مثل او برای سفر با قطار منتظر بود. «سلام! من امیرعلی هستم!» او با خوشحالی گفت. مهدی لبخند زد و پاسخ داد: «سلام! من هم مهدی هستم! چه سفر خوبی داریم!»\n\nقطار مهربان آمد و آنها سوار شدند. قطار شروع به حرکت کرد و صدای «تیک‌تیک، تیک‌تیک!» جالبی می‌زد. این صدا برای آنها شادی‌آور بود. امیرعلی و مهدی دست در دست هم به بیرون نگاه کردند و مناظر زیبا را تماشا کردند. اما ناگهان، قطار متوقف شد.\n\nامیرعلی نگران شد و گفت: «چرا قطار متوقف شده؟» او به سمت پنجره نگاه کرد. مهدی گفت: «نمی‌دانم! بیایید با هم فکر کنیم!» آنها با هم شروع به بررسی کردند و فهمیدند که قطار در حال تعمیر است.\n\nامیرعلی و مهدی تصمیم گرفتند صبر کنند. آنها با هم بازی کردند و قصه تعریف کردند. امیرعلی گفت: «ما می‌توانیم برای خودمان داستان بسازیم!» مهدی با چشمان درخشان گفت: «بله! این سفر را خیلی خاطره‌انگیز می‌کند!»\n\nبعد از مدتی، قطار دوباره حرکت کرد. امیرعلی خوشحال بود و گفت: «تجربه جدید با کمک تو خیلی راحت‌تر بود!» مهدی لبخند زد و گفت: «بله، همیشه با دوستان بهتر است!» و آنها ادامه سفر را با خوشحالی و آرامش سپری کردند.",
+    "moral": "تجربه‌های تازه با کمک دوستان آسان‌تر می‌شوند.",
+    "age_range": "4-6"
+  },
+  "privacy_dropped_fields": [],
+  "finished_at": "2026-12-06T18:26:15",
+  "usage": {
+    "calls": 8,
+    "prompt_tokens": 27324,
+    "completion_tokens": 3173
+  }
+}
