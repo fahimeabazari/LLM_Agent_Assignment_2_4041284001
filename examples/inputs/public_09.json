@@ -1,0 +1,26 @@
+{
+  "story_id": "public_09",
+  "child": {
+    "first_name": "مهسا",
+    "age": 8,
+    "interests": [
+      "گل‌ها",
+      "گیاهان",
+      "جادو"
+    ],
+    "favorite_character": "گیاه جادویی",
+    "reading_level": "ابتدایی"
+  },
+  "story_request": {
+    "theme": "مراقبت و مسئولیت‌پذیری",
+    "moral": "مراقبت هرروزه باعث رشد می‌شود",
+    "setting": "باغی جادویی",
+    "target_word_count": "400-500",
+    "must_include": [
+      "گیاهی که با مراقبت رشد می‌کند"
+    ],
+    "avoid": [
+      "پیام‌های غیرواقعی درباره طبیعت"
+    ]
+  }
+}
